@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+secrets/
+*token*
+*secret*
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Logs and temporary files
+*.log
+*.tmp
+temp/
+tmp/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Local databases and user-generated runtime data
+*.db
+*.sqlite
+*.sqlite3
+instance/
+
+# Large or private data: keep out of Git unless intentionally approved.
+# Remove/comment these rules only if these files are safe, necessary,
+# and permitted to publish.
+# data/private/
+# dataset/private/
+# *.csv
+
+# Model artifacts can be large. Uncomment if you do NOT intend to version them.
+# *.pkl
+# *.joblib
+# *.sav
+# *.h5
+# *.keras
